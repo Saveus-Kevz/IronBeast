@@ -1,4 +1,4 @@
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Saveus-Kevz/IronBeast)]
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Saveus-Kevz/IronBeast)
 
 IRON BEAST GYM MANAGEMENT SYSTEM
 ================================
