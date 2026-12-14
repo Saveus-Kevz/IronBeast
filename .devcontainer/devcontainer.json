@@ -1,0 +1,5 @@
+{
+  "name": "IronBeast CLI Demo",
+  "image": "eclipse-temurin:17-jdk",
+  "postAttachCommand": "mkdir -p out && find src -name '*.java' > sources.txt && javac -d out @sources.txt && java -cp out app.IronBeast"
+}
